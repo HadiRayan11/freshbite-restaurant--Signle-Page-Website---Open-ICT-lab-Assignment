@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBite | Restaurant & Menu</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .tagline { color: #f6c96b; font-size: 0.9rem; letter-spacing: 2px; }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar">
+      <a class="logo" href="#home">Fresh<span>Bite.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div class="hero-content">
+        <p class="tagline">GOOD FOOD. GOOD MOOD.</p>
+        <h1>Fresh flavours,<br>made with love.</h1>
+        <p class="hero-text">Enjoy tasty meals, fresh ingredients and a warm welcome at FreshBite.</p>
+        <a class="main-button" href="#menu">Explore our menu</a>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a meal" role="img">
+        <div class="plate"><span>🍔</span><span>🍟</span><span>🥗</span></div>
+        <p>Fresh • Tasty • Simple</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Made by Hadi</h2>
+      </div>
+      <p class="about-text">At FreshBite, we believe good food should be simple, and out assignments shall not be this hard and lengthy. Students are human beings too and we have a right to breath too.</p>
+      <div class="features">
+        <article class="feature-card"><span>🥬</span><h3>Fresh ingredients</h3><p>Quality is not certified.</p></article>
+        <article class="feature-card"><span>👨‍🍳</span><h3>Made with disgust</h3><p>The chef is saqlain and he doesn't know how to cook.</p></article>
+        <article class="feature-card"><span>😊</span><h3>Friendly service</h3><p>But if you argue alot, we'll sit you down.</p></article>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow">WHAT'S COOKING?</p>
+        <h2>YUM YUM</h2>
+        <p>Choose a favourite and add it to your order.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="menu-card">
+          <div class="food-image">🍔</div><div class="menu-info"><div class="dish-line"><h3>Classic Burger</h3><strong>Rs. 850</strong></div><p>Juicy grilled patty, fresh lettuce and house sauce.</p><button class="add-button" data-item="Classic Burger">Add to order</button></div>
+        </article>
+        <article class="menu-card">
+          <div class="food-image">🍕</div><div class="menu-info"><div class="dish-line"><h3>Cheese Pizza</h3><strong>Rs. 1,200</strong></div><p>Golden crust topped with cheese and fresh herbs.</p><button class="add-button" data-item="Cheese Pizza">Add to order</button></div>
+        </article>
+        <article class="menu-card">
+          <div class="food-image">🍝</div><div class="menu-info"><div class="dish-line"><h3>Creamy Pasta</h3><strong>Rs. 950</strong></div><p>Creamy sauce, herbs and a little parmesan.</p><button class="add-button" data-item="Creamy Pasta">Add to order</button></div>
+        </article>
+        <article class="menu-card">
+          <div class="food-image">🥗</div><div class="menu-info"><div class="dish-line"><h3>Fresh Salad</h3><strong>Rs. 650</strong></div><p>Crisp vegetables with our light house dressing.</p><button class="add-button" data-item="Fresh Salad">Add to order</button></div>
+        </article>
+        <article class="menu-card">
+          <div class="food-image">🍗</div><div class="menu-info"><div class="dish-line"><h3>Grilled Chicken</h3><strong>Rs. 1,350</strong></div><p>Seasoned chicken served with a side of fries.</p><button class="add-button" data-item="Grilled Chicken">Add to order</button></div>
+        </article>
+        <article class="menu-card">
+          <div class="food-image">🥤</div><div class="menu-info"><div class="dish-line"><h3>Chilled Drink</h3><strong>Rs. 250</strong></div><p>A refreshing drink to go with your meal.</p><button class="add-button" data-item="Chilled Drink">Add to order</button></div>
+        </article>
+      </div>
+      <p class="order-count" id="orderCount" aria-live="polite">Your order: 0 items</p>
+    </section>
+
+    <section class="contact-section section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>We'd love to hear from you.</h2>
+        <p>Have an enquiry? Well Keep it to yourself cuz this is just a single page website assignment.</p>
+        <p><strong>Address:</strong> Akhtar Colony Karachi</p>
+        <p><strong>Phone:</strong> 0335-525-6660</p>
+        <p><strong>Email:</strong> hadiabeer786@gmail.com</p>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <label for="email">Email address</label>
+        <input type="email" id="email" placeholder="name@example.com" required>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message..." required></textarea>
+        <button class="main-button" type="submit">Send message</button>
+        <p id="formMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#home">Fresh<span>Bite.</span></a>
+    <p style="margin: 8px 0;">Single Page Website Assignment - Open Ended Lab</p>
+    <p>Hadi Rayan - 41556</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
