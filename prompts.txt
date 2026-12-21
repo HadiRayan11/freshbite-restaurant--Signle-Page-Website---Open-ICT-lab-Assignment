@@ -1,13 +1,9 @@
 AI PROMPTS USED
 
-1. Brand identity:
-Create a simple and friendly identity for a student restaurant website named FreshBite. Use a warm, welcoming tone and a fresh-food theme.
+1. Create a simple and friendly identity for a student restaurant website named FreshBite. Use a warm, welcoming tone and a fresh-food theme.
 
-2. Website headings and content:
-Write short and easy-to-understand website content for a restaurant called FreshBite. Include an about section, menu section and contact section.
+2. Write short and easy-to-understand website content for a restaurant called FreshBite. Include an about section, menu section and contact section.
 
-3. Menu descriptions:
-Create short descriptions for a classic burger, cheese pizza, creamy pasta, fresh salad, grilled chicken and a chilled drink. Keep the descriptions simple.
+3. Create short descriptions for a classic burger, cheese pizza, creamy pasta, fresh salad, grilled chicken and a chilled drink. Keep the descriptions simple.
 
-4. Contact details:
-Create sample contact details for a fictional restaurant website based in Karachi, Pakistan. Clearly use sample information rather than real business details.
+4. Create sample contact details for a fictional restaurant website based in Karachi, Pakistan. Clearly use sample information rather than real business details.

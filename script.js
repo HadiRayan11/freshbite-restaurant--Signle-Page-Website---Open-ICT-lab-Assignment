@@ -3,17 +3,21 @@ let orderItems = [];
 const addButtons = document.querySelectorAll(".add-button");
 const orderCount = document.getElementById("orderCount");
 
-addButtons.forEach(function(button) {
-  button.addEventListener("click", function() {
+addButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
     orderItems.push(button.dataset.item);
-    orderCount.textContent = "Your order: " + orderItems.length + " item(s) — " + orderItems.join(", ");
+    orderCount.textContent =
+      "Your order: " +
+      orderItems.length +
+      " item(s) — " +
+      orderItems.join(", ");
     button.textContent = "Added!";
   });
 });
 
 const contactForm = document.getElementById("contactForm");
 
-contactForm.addEventListener("submit", function(event) {
+contactForm.addEventListener("submit", function (event) {
   event.preventDefault();
 
   const name = document.getElementById("name").value.trim();
@@ -26,7 +30,8 @@ contactForm.addEventListener("submit", function(event) {
     formMessage.textContent = "Please fill in all fields.";
   } else {
     formMessage.style.color = "#28734b";
-    formMessage.textContent = "Thank you, " + name + "! Your message has been received.";
+    formMessage.textContent =
+      "Thank you, " + name + "! Your message has been received.";
     contactForm.reset();
   }
 });
